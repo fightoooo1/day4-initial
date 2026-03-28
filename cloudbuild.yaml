@@ -10,7 +10,7 @@ steps:
   args:
   - run
   - deploy
-  - day4-service
+  - service-b
   - --image
   - gcr.io/$PROJECT_ID/day4-app
   - --region
